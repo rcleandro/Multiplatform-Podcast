@@ -64,8 +64,8 @@ detekt = "1.23.8"
 
 # Firebase
 firebase-bom = "35.1.0"
-firebase-gitlive = "2.8.0"
-google-services = "4.5.0"
+firebase-gitlive = "3.0.0"
+google-services = "4.6.0"
 firebase-crashlytics-plugin = "3.0.8"
 
 # Testes
